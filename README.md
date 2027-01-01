@@ -1,5 +1,11 @@
 # RustAdmin
 
+> This is woffko's working fork of [RustAdmin](https://github.com/RustAdministrator/rustadmin).
+> The `main` branch here is a June 2026 snapshot. See the parent project
+> for [release notes](https://github.com/RustAdministrator/rustadmin/releases),
+> [issues](https://github.com/RustAdministrator/rustadmin/issues) and
+> [work submitted from this fork](https://github.com/RustAdministrator/rustadmin/pulls?q=author%3Awoffko).
+
 **RustAdmin** is an experimental fork of [RustDesk](https://github.com/rustdesk/rustdesk) focused on self-hosted remote administration, local networks, and VPN-first deployments.
 
 The project keeps RustDesk’s open-source foundation while exploring a stricter security posture, safer defaults, better administrative workflows, and improved desktop usability.
